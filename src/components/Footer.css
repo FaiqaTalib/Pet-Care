@@ -1,0 +1,84 @@
+ :root {
+     --primary: #2D5016;
+     --secondary: #4E8541;
+     --accent: #FF6B6B;
+     --light: #FFF8E7;
+     --biege:#f5e9ce;
+     --highlight: #FFB4B4;
+     --white: #FFFFFF;
+     --gray: #6B7280
+     --light-gray: #F3F4F6;
+     --dark-gray: #374151;
+     --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+     --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+ }
+.footer {
+  background-color: var(--biege);
+  border-top: 1px solid var(--light-gray);
+  padding: 40px 20px;
+  box-shadow: var(--shadow);
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-logo:hover .logo-icon {
+  transform: rotate(15deg) scale(1.05);
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.footer-link:hover {
+  color: var(--secondary);
+}
+
+.footer-social {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social a {
+  color: var(--gray);
+  font-size: 18px;
+  transition: var(--transition);
+}
+
+.footer-social a:hover {
+  color: var(--accent);
+}
+
+.footer-bottom {
+  font-size: 14px;
+  color: var(--gray);
+}

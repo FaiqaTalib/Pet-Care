@@ -1,0 +1,13 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color:#faf0d9;
+}
+.mainApp{
+    padding: 0;
+    margin: 0;
+    
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Max",
+  "species": "Dog",
+  "breed": "Golden Retriever",
+  "age": "3 years",
+  "lastVaccination": "2023-06-15", 
+  "feedingSchedule": {
+    "morning": { "time": "8:00 AM", "amount": "1.5 cups" },
+    "noon": { "time": "12:00 PM", "amount": "0.5 cups" },
+    "evening": { "time": "6:00 PM", "amount": "2 cups" }
+  },
+  "groomingVideos": [
+    { "title": "Brushing Techniques", "duration": "5:24", "thumbnail": "brushing.jpg" },
+    { "title": "Bath Time Tips", "duration": "7:15", "thumbnail": "bath.jpg" },
+    { "title": "Nail Trimming Guide", "duration": "4:30", "thumbnail": "nails.jpg" }
+  ],
+  "healthTips": [
+    { "title": "Dental Health", "description": "Brush your pet's teeth regularly", "icon": "heart" },
+    { "title": "Exercise", "description": "30 mins daily exercise recommended", "icon": "running" },
+    { "title": "Nutrition", "description": "Balanced diet for optimal health", "icon": "utensils" }
+  ],
+  "trainingTips": [
+    { "title": "Basic Commands", "description": "Start with sit, stay, and come", "icon": "graduation-cap" },
+    { "title": "Positive Reinforcement", "description": "Use treats and praise for good behavior", "icon": "award" },
+    { "title": "Consistency", "description": "Train at the same time daily", "icon": "clock" }
+  ],
+  "products": [
+    { "name": "Dental Chews", "price": 12.99, "category": "Dental", "image": "bone" },
+    { "name": "Pet Shampoo", "price": 15.99, "category": "Grooming", "image": "shower" },
+    { "name": "Orthopedic Bed", "price": 49.99, "category": "Comfort", "image": "bed" },
+    { "name": "Joint Supplements", "price": 24.99, "category": "Health", "image": "pills" },
+    { "name": "Interactive Toy", "price": 18.99, "category": "Toys", "image": "gamepad" },
+    { "name": "Premium Food", "price": 39.99, "category": "Food", "image": "utensils" }
+  ],
+  "emergencyContacts": [
+    { "name": "24/7 Emergency Vet", "number": "(555) 123-4567", "icon": "ambulance" },
+    { "name": "Poison Control", "number": "(555) 555-POISON", "icon": "poison" },
+    { "name": "Animal Hospital", "number": "(555) 987-6543", "icon": "hospital" }
+  ],
+  "clinicInfo": {
+    "name": "FurEver Care Veterinary Clinic",
+    "address": "123 Pet Care Avenue, New York, NY 10001",
+    "phone": "(555) 123-4567",
+    "email": "info@furevercare.com",
+    "hours": "Mon-Fri 8am-8pm, Sat-Sun 9am-5pm"
+  }
+}

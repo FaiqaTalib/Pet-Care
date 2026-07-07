@@ -1,0 +1,10 @@
+[
+    { id: 1, name: "Dental Chews", price: "$12.99", category: "Dental", icon: "bone" },
+    { id: 2, name: "Pet Shampoo", price: "$15.99", category: "Grooming", icon: "shower" },
+    { id: 3, name: "Orthopedic Bed", price: "$49.99", category: "Comfort", icon: "bed" },
+    { id: 4, name: "Joint Supplements", price: "$24.99", category: "Health", icon: "pills" },
+    { id: 5, name: "Interactive Toy", price: "$18.99", category: "Toys", icon: "gamepad" },
+    { id: 6, name: "Premium Food", price: "$39.99", category: "Food", icon: "utensils" },
+    { id: 7, name: "Flea Treatment", price: "$29.99", category: "Health", icon: "spray-can" },
+    { id: 8, name: "Training Clicker", price: "$8.99", category: "Training", icon: "hand-pointer" }
+  ];

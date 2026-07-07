@@ -1,0 +1,511 @@
+:root {
+  --sage-green: #87A96B;
+  --warm-coral: #FF6B6B;
+  --soft-cream: #FFF8E7;
+  --deep-forest: #FF6B6B;
+  --peachy-pink: #FFB4B4;
+  --pure-white: #FFFFFF;
+  --light-sage: #C9D8B6;
+  --dark-sage: #FF6B6B;
+}
+
+/* Main Container */
+.furever-main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.furever-hero-section {
+  background: linear-gradient(to right, rgba(135, 169, 107, 0.9), rgba(45, 80, 22, 0.8)), url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+  color: var(--pure-white);
+  padding: 120px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.furever-hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.furever-hero-section .furever-main-container {
+  position: relative;
+  z-index: 2;
+}
+
+.furever-hero-section h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  font-weight: 800;
+}
+
+.furever-hero-section p {
+  font-size: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+  font-weight: 300;
+}
+
+/* Section Title Block */
+.furever-section-title-block {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.furever-section-title-block h2 {
+  font-size: 2.5rem;
+  color: var(--sage-green);
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.furever-section-title-block h2::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: var(--warm-coral);
+  border-radius: 2px;
+}
+
+.furever-section-title-block p {
+  color: var(--deep-forest);
+  max-width: 700px;
+  margin: 20px auto 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* About Content Section */
+.furever-about-content-section {
+  padding: 100px 0;
+  background-color: var(--soft-cream);
+}
+
+.furever-about-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.furever-about-card-item {
+  background: var(--pure-white);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-top: 5px solid var(--warm-coral);
+}
+
+.furever-about-card-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.furever-about-image-placeholder {
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+}
+
+.mission-img {
+  background-color: var(--light-sage);
+  background-image: url('https://images.unsplash.com/photo-1596272875729-ed2ff7d6d9c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+}
+
+.values-img {
+  background-color: var(--peachy-pink);
+  background-image: url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+}
+
+.promise-img {
+  background-color: var(--light-sage);
+  background-image: url('https://plus.unsplash.com/premium_photo-1664301168471-1e0d7ddebd3a?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzl8fHJhYmJpdHxlbnwwfHwwfHx8MA%3D%3D');
+}
+
+.furever-about-card-content-wrapper {
+  padding: 30px;
+}
+
+.furever-about-card-content-wrapper h3 {
+  color: var(--sage-green);
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.furever-about-card-content-wrapper p {
+  color: var(--deep-forest);
+  line-height: 1.6;
+}
+
+/* Stats Section */
+.furever-stats-section-wrapper {
+  padding: 100px 0;
+  background: linear-gradient(135deg, var(--sage-green) 0%, var(--dark-sage) 100%);
+  color: var(--pure-white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.furever-stats-section-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+  opacity: 0.3;
+}
+
+.furever-stats-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.furever-stat-item-card {
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.furever-stat-item-card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.furever-stat-number-display {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--pure-white);
+}
+
+.furever-stat-item-card p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Team Section */
+.furever-team-section-wrapper {
+  padding: 100px 0;
+  background-color: var(--pure-white);
+}
+
+.furever-team-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.furever-team-member-card {
+  background: var(--pure-white);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  border: 1px solid var(--light-sage);
+  transition: all 0.3s ease;
+}
+
+.furever-team-member-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.furever-team-member-image {
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+}
+
+.sohail-img {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+}
+
+.izan-img {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+}
+
+.junaid-img {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+}
+
+.shabbir-img {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+}
+
+.furever-team-member-info-block {
+  padding: 25px;
+}
+
+.furever-team-member-info-block h3 {
+  color: var(--sage-green);
+  margin-bottom: 5px;
+  font-size: 1.4rem;
+}
+
+.furever-team-member-role-text {
+  color: var(--warm-coral);
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.furever-team-member-info-block p {
+  color: var(--deep-forest);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.furever-social-links-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.furever-social-links-container a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--light-sage);
+  color: var(--pure-white);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.furever-social-links-container a:hover {
+  background: var(--sage-green);
+  transform: translateY(-3px);
+}
+
+/* Testimonials Section */
+.furever-testimonials-section-wrapper {
+  padding: 100px 0;
+  background-color: var(--soft-cream);
+}
+
+.furever-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.furever-testimonial-card {
+  background: var(--pure-white);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid var(--warm-coral);
+  transition: all 0.3s ease;
+}
+
+.furever-testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.furever-testimonial-content-text {
+  font-style: italic;
+  margin-bottom: 25px;
+  color: var(--deep-forest);
+  line-height: 1.7;
+  font-size: 1.05rem;
+  position: relative;
+}
+
+.furever-testimonial-content-text::before {
+  content: "";
+  font-size: 4rem;
+  color: var(--light-sage);
+  position: absolute;
+  top: -20px;
+  left: -10px;
+  opacity: 0.3;
+  font-family: Georgia, serif;
+}
+
+.furever-testimonial-author-info {
+  display: flex;
+  align-items: center;
+}
+
+.furever-testimonial-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 15px;
+  background-size: cover;
+  background-position: center;
+}
+
+.laiba-avatar {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80');
+}
+
+.nabeel-avatar {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80');
+}
+
+.amna-avatar {
+  background-color: #e0e0e0;
+  background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80');
+}
+
+.furever-testimonial-author-info h4 {
+  color: var(--sage-green);
+  margin-bottom: 5px;
+}
+
+.furever-testimonial-author-info p {
+  color: var(--warm-coral);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* CTA Section */
+.furever-cta-section {
+  padding: 80px 0;
+  background: linear-gradient(to right, var(--sage-green), var(--dark-sage));
+  color: var(--pure-white);
+  text-align: center;
+}
+
+.furever-cta-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.furever-cta-section p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  opacity: 0.9;
+}
+
+.furever-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.furever-btn-primary, .furever-btn-secondary {
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.furever-btn-primary {
+  background: var(--warm-coral);
+  color: var(--pure-white);
+}
+
+.furever-btn-primary:hover {
+  background: #ff5252;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.furever-btn-secondary {
+  background: transparent;
+  color: var(--pure-white);
+  border: 2px solid var(--pure-white);
+}
+
+.furever-btn-secondary:hover {
+  background: var(--pure-white);
+  color: var(--sage-green);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .furever-hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .furever-hero-section p {
+    font-size: 1.2rem;
+  }
+  
+  .furever-section-title-block h2 {
+    font-size: 2rem;
+  }
+  
+  .furever-stat-number-display {
+    font-size: 2.5rem;
+  }
+  
+  .furever-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .furever-btn-primary, .furever-btn-secondary {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .furever-testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .furever-hero-section {
+    padding: 80px 0;
+  }
+  
+  .furever-hero-section h1 {
+    font-size: 2rem;
+  }
+  
+  .furever-about-grid-layout,
+  .furever-team-grid-layout,
+  .furever-stats-grid-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .furever-section-title-block h2 {
+    font-size: 1.8rem;
+  }
+}

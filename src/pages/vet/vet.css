@@ -1,0 +1,220 @@
+        /* Color Variables */
+        :root {
+            --sage-green: #87A96B;
+            --warm-coral: #FF6B6B;
+            --soft-cream: #FFF8E7;
+            --deep-forest: #2D5016;
+            --peachy-pink: #FFB4B4;
+            --pure-white: #FFFFFF;
+        }
+
+     
+    
+        .vet-container {
+           padding-top: 40px;
+        }
+
+        .welcome-section {
+            background-color: var(--pure-white);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .welcome-section h2 {
+            color: var(--sage-green);
+            margin-bottom: 10px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--pure-white);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h3 {
+            color: var(--sage-green);
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--peachy-pink);
+        }
+
+        .profile-card {
+            grid-column: 1 / 2;
+        }
+
+        .slots-card {
+            grid-column: 2 / 3;
+        }
+
+        .case-studies-card {
+            grid-column: 1 / 3;
+        }
+
+       
+        .profile-content {
+            display: flex;
+            padding-top: 35px;
+            flex-direction: row;
+            align-items: center !important;
+            justify-content: center;
+            text-align: start !important;
+            flex-wrap: wrap;
+        }
+
+        .profile-image {
+            width: 30%;
+            height: 60%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--sage-green);
+            margin-right: 20px;
+        }
+
+        .profile-details h4 {
+            color: var(--deep-forest);
+            margin-bottom: 5px;
+        }
+
+        .profile-details p {
+            margin-bottom: 8px;
+            color: #555;
+            
+        }
+
+        .specialization {
+            display: inline-block;
+            background-color: var(--peachy-pink);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        /* Slots Section */
+        .slots-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .slot-section h4 {
+            color: var(--deep-forest);
+            margin-bottom: 10px;
+        }
+
+        .slot-list {
+            list-style: none;
+        }
+
+        .slot-item {
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            border-radius: 6px;
+            background-color: var(--soft-cream);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .booked {
+            border-left: 4px solid var(--warm-coral);
+        }
+
+        .available {
+            border-left: 4px solid var(--sage-green);
+        }
+
+        /* Case Studies Section */
+        .case-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .case-item {
+            background-color: var(--soft-cream);
+            padding: 15px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+        }
+
+        .case-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .case-item h4 {
+            color: var(--deep-forest);
+            margin-bottom: 10px;
+        }
+
+        .case-item p {
+            color: #555;
+            font-size: 14px;
+        }
+
+        .case-species {
+            display: inline-block;
+            background-color: var(--sage-green);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 15px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: var(--deep-forest);
+            color: var(--pure-white);
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+            
+            .profile-card, .slots-card, .case-studies-card {
+                grid-column: 1 / 2;
+            }
+            
+            .slots-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .profile-content {
+                flex-direction: column;
+                text-align: center;
+            }
+              .profile-details h4{
+                text-align: center;
+              }
+            .profile-image {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 5px 0;
+            }
+        }
